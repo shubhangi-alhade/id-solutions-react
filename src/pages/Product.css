@@ -1,0 +1,246 @@
+.product-page {
+  width: 100%;
+}
+
+.product-hero {
+  background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-blue) 100%);
+  color: var(--white);
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.product-hero-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.product-hero-content p {
+  font-size: 1.3rem;
+  opacity: 0.95;
+}
+
+.product-overview {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.overview-content {
+  margin-top: 30px;
+}
+
+.overview-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-dark);
+}
+
+.overview-text p {
+  margin-bottom: 20px;
+}
+
+.features-section {
+  background: var(--bg-blue);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.feature-card {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px var(--shadow);
+  transition: transform 0.3s ease;
+  border-top: 4px solid var(--primary-blue);
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px var(--shadow);
+}
+
+.feature-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.feature-card h3 {
+  color: var(--primary-blue);
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.feature-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.feature-card li {
+  padding: 10px 0;
+  color: var(--text-dark);
+  font-size: 1rem;
+  border-bottom: 1px solid var(--bg-blue);
+  padding-left: 25px;
+  position: relative;
+}
+
+.feature-card li:last-child {
+  border-bottom: none;
+}
+
+.feature-card li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--primary-blue);
+  font-weight: 700;
+}
+
+.types-section {
+  background: var(--white);
+}
+
+.types-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.type-card {
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px var(--shadow);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  border: 2px solid var(--bg-blue);
+}
+
+.type-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px var(--shadow);
+  border-color: var(--primary-blue);
+}
+
+.type-header {
+  background: linear-gradient(135deg, var(--primary-blue), var(--light-blue));
+  color: var(--white);
+  padding: 25px;
+  text-align: center;
+}
+
+.type-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.type-header h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.type-content {
+  padding: 25px;
+}
+
+.type-content p {
+  color: var(--text-dark);
+  font-size: 1.05rem;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.type-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.type-content li {
+  padding: 8px 0;
+  color: var(--text-dark);
+  font-size: 1rem;
+  padding-left: 25px;
+  position: relative;
+}
+
+.type-content li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--primary-blue);
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.benefits-section {
+  background: var(--bg-blue);
+}
+
+.benefits-list {
+  max-width: 800px;
+  margin: 40px auto 0;
+}
+
+.benefit-item {
+  display: flex;
+  gap: 20px;
+  background: var(--white);
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px var(--shadow);
+  transition: transform 0.3s ease;
+}
+
+.benefit-item:hover {
+  transform: translateX(5px);
+}
+
+.benefit-check {
+  width: 40px;
+  height: 40px;
+  background: var(--primary-blue);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.benefit-content h4 {
+  color: var(--primary-blue);
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.benefit-content p {
+  color: var(--text-dark);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .product-hero-content h1 {
+    font-size: 2rem;
+  }
+  
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .types-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,397 @@
+.demo-page {
+  width: 100%;
+}
+
+.demo-hero {
+  background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-blue) 100%);
+  color: var(--white);
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.demo-hero-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.demo-hero-content p {
+  font-size: 1.3rem;
+  opacity: 0.95;
+}
+
+.demo-intro-section {
+  background: var(--bg-blue);
+}
+
+.demo-intro {
+  text-align: center;
+}
+
+.samples-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.sample-card {
+  background: var(--white);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sample-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px var(--shadow);
+}
+
+.sample-card-header {
+  padding: 20px;
+  color: var(--white);
+  text-align: center;
+}
+
+.sample-card-header h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.sample-card-body {
+  padding: 25px;
+}
+
+.id-card-preview {
+  border: 2px solid;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  background: var(--white);
+}
+
+.id-card-header {
+  padding: 15px;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.id-card-logo {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.id-card-institution {
+  flex: 1;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.id-card-content {
+  padding: 15px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.id-card-photo-placeholder {
+  width: 80px;
+  height: 100px;
+  background: var(--bg-blue);
+  border: 2px dashed var(--primary-blue);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-light);
+  font-size: 0.8rem;
+}
+
+.id-card-details {
+  flex: 1;
+}
+
+.id-card-name {
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 5px;
+  color: var(--text-dark);
+}
+
+.id-card-info,
+.id-card-id {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  margin-bottom: 3px;
+}
+
+.id-card-footer {
+  padding: 10px 15px;
+  border-top: 1px solid #e5e7eb;
+  text-align: right;
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+.sample-description {
+  color: var(--text-dark);
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.sample-features h4 {
+  color: var(--primary-blue);
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.sample-features ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sample-features li {
+  padding: 5px 0;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+}
+
+.sample-features li::before {
+  content: "✓ ";
+  color: var(--primary-blue);
+  font-weight: 700;
+  margin-right: 5px;
+}
+
+.demo-showcase {
+  margin-top: 40px;
+}
+
+.showcase-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background: var(--white);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px var(--shadow);
+}
+
+.showcase-id-card {
+  border: 2px solid var(--primary-blue);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--white);
+  max-width: 400px;
+}
+
+.card-top-section {
+  padding: 20px;
+  background: linear-gradient(135deg, var(--primary-blue), var(--light-blue));
+  color: var(--white);
+  text-align: center;
+}
+
+.school-logo,
+.college-logo,
+.company-logo,
+.corp-logo {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.school-name,
+.college-name,
+.company-name,
+.corp-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.school-location {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.card-middle-section {
+  padding: 20px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.student-photo,
+.employee-photo,
+.corp-photo {
+  width: 100px;
+  height: 120px;
+  background: var(--bg-blue);
+  border: 2px solid var(--primary-blue);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.student-info,
+.employee-info,
+.corp-info {
+  flex: 1;
+}
+
+.student-name,
+.employee-name,
+.corp-name-text {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: var(--text-dark);
+}
+
+.student-class,
+.student-course,
+.student-year,
+.employee-designation,
+.employee-department,
+.corp-role,
+.corp-access {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  margin-bottom: 5px;
+}
+
+.student-id,
+.employee-id,
+.corp-id {
+  font-size: 0.85rem;
+  color: var(--primary-blue);
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.card-bottom-section {
+  padding: 15px 20px;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.validity {
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+
+.signature-line {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  text-align: right;
+}
+
+.barcode-placeholder,
+.qr-placeholder {
+  font-size: 0.7rem;
+  color: var(--text-light);
+  letter-spacing: 2px;
+}
+
+.showcase-info {
+  padding: 20px;
+}
+
+.showcase-info h3 {
+  color: var(--primary-blue);
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.showcase-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.showcase-info li {
+  padding: 10px 0;
+  color: var(--text-dark);
+  font-size: 1rem;
+  border-bottom: 1px solid var(--bg-blue);
+}
+
+.showcase-info li:last-child {
+  border-bottom: none;
+}
+
+.demo-cta-section {
+  background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-blue) 100%);
+  color: var(--white);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.demo-cta-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.demo-cta-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.95;
+}
+
+.demo-cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--white);
+  border: 2px solid var(--white);
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-secondary:hover {
+  background-color: var(--white);
+  color: var(--primary-blue);
+}
+
+@media (max-width: 768px) {
+  .demo-hero-content h1 {
+    font-size: 2rem;
+  }
+  
+  .samples-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .showcase-card {
+    grid-template-columns: 1fr;
+  }
+  
+  .demo-cta-content h2 {
+    font-size: 2rem;
+  }
+}
